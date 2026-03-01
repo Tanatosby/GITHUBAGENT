@@ -1,2 +1,1 @@
-# GITHUBAGENT
-A github agent created with Cursor
+<p>A github agent created with cursor app. This project was developed in cursor with vibe coding.</p>
